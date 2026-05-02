@@ -5,17 +5,17 @@ Your wedding is not just a ceremony—it is a once-in-a-lifetime story filled wi
 
 **Why Wedding Photography Matters**
 
-Weddings pass quickly, but photographs stay forever. Every smile, every tear, every ritual holds meaning. That’s why choosing the right photographer in Dehradun is one of the most important decisions for your wedding. We don’t just click pictures—we preserve emotions, relationships, and memories that you will cherish for a lifetime.
+Weddings pass quickly, but photographs stay forever. Every smile, every tear, every ritual holds meaning. That’s why choosing the right [photographer in Dehradun](https://maps.app.goo.gl/2u8CKY4uddYBFf4P7) is one of the most important decisions for your wedding. We don’t just click pictures—we preserve emotions, relationships, and memories that you will cherish for a lifetime.
 
 **Our Approach – Real Moments, Real Emotions**
 
-At The Wedding Psalm, we follow a candid and storytelling approach. Instead of forced poses, we focus on capturing genuine emotions. This natural style has helped us stand out among wedding photographers in Dehradun.
+At The Wedding Psalm, we follow a candid and storytelling approach. Instead of forced poses, we focus on capturing genuine emotions. This natural style has helped us stand out among [wedding photographers in Dehradun](https://maps.app.goo.gl/2u8CKY4uddYBFf4P7).
 
 From the nervous excitement before the ceremony to the joy of celebrations with family and friends, we document everything with care and creativity. Our aim is to make every frame feel alive, so when you look back, you relive the moment.
 
 **Services We Offer**
 
-As one of the best wedding photographers in Dehradun, we provide complete wedding photography solutions:
+As one of the best [wedding photographers in Dehradun](https://theweddingpsalm.in/), we provide complete wedding photography solutions:
 
 Wedding Photography (Candid & Traditional)
 Cinematic Wedding Films
